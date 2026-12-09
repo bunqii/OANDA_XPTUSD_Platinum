@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_XPTUSD_Platinum_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_XPTUSD_Platinum_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 7647,
+  "row_count": 9046,
   "first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 253
   },
   "last_candle": {
-    "time": 1796733060,
-    "Time": "2026-12-08T12:31:00.000000000Z",
-    "open": 1324.6,
-    "high": 1325.147,
-    "low": 1324.153,
-    "close": 1324.202,
-    "volume": 100
+    "time": 1796820720,
+    "Time": "2026-12-09T12:52:00.000000000Z",
+    "open": 1336.05,
+    "high": 1336.298,
+    "low": 1334.957,
+    "close": 1335.106,
+    "volume": 90
   },
   "csv_file": "OANDA_XPTUSD_Platinum_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 7647,
+  "csv_row_count": 9046,
   "csv_first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 253
   },
   "csv_last_candle": {
-    "time": 1796733060,
-    "Time": "2026-12-08T12:31:00.000000000Z",
-    "open": 1324.6,
-    "high": 1325.147,
-    "low": 1324.153,
-    "close": 1324.202,
-    "volume": 100
+    "time": 1796820720,
+    "Time": "2026-12-09T12:52:00.000000000Z",
+    "open": 1336.05,
+    "high": 1336.298,
+    "low": 1334.957,
+    "close": 1335.106,
+    "volume": 90
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-08T12:32:36.000000000Z",
-  "generated_at": "2026-12-08T12:32:36.000000000Z",
+  "verified_at": "2026-12-09T12:53:35.000000000Z",
+  "generated_at": "2026-12-09T12:53:35.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-07T09:00:00Z",
-        "to": "2026-12-08T12:32:00Z",
+        "from": "2026-12-08T12:26:00Z",
+        "to": "2026-12-09T12:53:00Z",
         "code": 200,
         "msg": "OK"
       }
